@@ -1,0 +1,51 @@
+{
+  "retrieved_at": {
+    "a": "2026-08-27T11:53:52.0123691Z",
+    "b": "2026-08-27T11:53:53.4412555Z",
+    "c": "2026-08-27T11:53:54.8375507Z",
+    "d": "2026-08-27T12:04:45.2446947Z"
+  },
+  "common_parameters": {
+    "format": "json",
+    "query.term": "AREA[StudyType]INTERVENTIONAL",
+    "filter.overallStatus": "RECRUITING",
+    "pageSize": "20",
+    "countTotal": "true"
+  },
+  "variants": {
+    "a": {
+      "query.cond": "spinal muscular atrophy",
+      "request_url": "https://clinicaltrials.gov/api/v2/studies?format=json&query.cond=spinal%20muscular%20atrophy&query.term=AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=RECRUITING&pageSize=20&countTotal=true",
+      "raw_fixture": "ctgov_sma_variant_a_raw.json",
+      "total_count": 48,
+      "returned_count": 20,
+      "condition_list_match_count": 11
+    },
+    "b": {
+      "query.cond": "\"spinal muscular atrophy\"",
+      "request_url": "https://clinicaltrials.gov/api/v2/studies?format=json&query.cond=%22spinal%20muscular%20atrophy%22&query.term=AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=RECRUITING&pageSize=20&countTotal=true",
+      "raw_fixture": "ctgov_sma_variant_b_raw.json",
+      "total_count": 37,
+      "returned_count": 20,
+      "condition_list_match_count": 14
+    },
+    "c": {
+      "filter.advanced": "AREA[ConditionSearch]\"spinal muscular atrophy\"",
+      "request_url": "https://clinicaltrials.gov/api/v2/studies?format=json&filter.advanced=AREA%5BConditionSearch%5D%22spinal%20muscular%20atrophy%22&query.term=AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=RECRUITING&pageSize=20&countTotal=true",
+      "raw_fixture": "ctgov_sma_variant_c_raw.json",
+      "total_count": 37,
+      "returned_count": 20,
+      "condition_list_match_count": 14
+    },
+    "d": {
+      "filter.advanced": "AREA[Condition]\"spinal muscular atrophy\"",
+      "request_url": "https://clinicaltrials.gov/api/v2/studies?format=json&filter.advanced=AREA%5BCondition%5D%22spinal%20muscular%20atrophy%22&query.term=AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=RECRUITING&pageSize=20&countTotal=true",
+      "raw_fixture": "ctgov_sma_variant_d_raw.json",
+      "total_count": 28,
+      "returned_count": 20,
+      "condition_list_match_count": 16,
+      "condition_list_match_count_including_inverted_alias": 20,
+      "inverted_alias": "Muscular Atrophy, Spinal"
+    }
+  }
+}

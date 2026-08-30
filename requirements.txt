@@ -1,0 +1,9 @@
+fastembed==0.8.0
+langgraph==1.2.11
+langgraph-checkpoint-sqlite==3.1.1
+numpy==2.5.2
+pydantic==2.13.5
+python-dotenv==1.2.2
+PyYAML==6.0.3
+rank-bm25==0.2.2
+streamlit==1.62.0

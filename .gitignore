@@ -1,0 +1,20 @@
+# Secrets — never commit
+.env
+
+# Virtual environment and package caches
+.venv/
+.uv-cache/
+.uv-python/
+
+# Python leftovers
+**/__pycache__/
+*.pyc
+
+# Runtime workflow state (local, potentially sensitive, and recreated on use)
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal
+**/*checkpoint*.sqlite*
+
+# Downloaded local embedding-model weights (the small generated index is kept)
+rag/model_cache/

@@ -1,0 +1,38 @@
+{
+  "retrieved_at": {
+    "b": "2026-08-27T12:44:28.1276740Z",
+    "d": "2026-08-27T12:44:29.4686867Z"
+  },
+  "common_parameters": {
+    "format": "json",
+    "query.term": "AREA[StudyType]INTERVENTIONAL",
+    "filter.overallStatus": "RECRUITING",
+    "pageSize": "50",
+    "countTotal": "true"
+  },
+  "variants": {
+    "b": {
+      "query.cond": "\"spinal muscular atrophy\"",
+      "request_url": "https://clinicaltrials.gov/api/v2/studies?format=json&query.cond=%22spinal%20muscular%20atrophy%22&query.term=AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=RECRUITING&pageSize=50&countTotal=true",
+      "raw_fixture": "ctgov_sma_variant_b_page50_raw.json",
+      "sha256": "EB92261957FC3EA80BD466645E2915E49767ADCD22D48EDB7E173B085676075A",
+      "total_count": 37,
+      "returned_count": 37,
+      "sma_alias_condition_count": 29
+    },
+    "d": {
+      "filter.advanced": "AREA[Condition]\"spinal muscular atrophy\"",
+      "request_url": "https://clinicaltrials.gov/api/v2/studies?format=json&filter.advanced=AREA%5BCondition%5D%22spinal%20muscular%20atrophy%22&query.term=AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=RECRUITING&pageSize=50&countTotal=true",
+      "raw_fixture": "ctgov_sma_variant_d_page50_raw.json",
+      "sha256": "C96C417C847CB62495AE63F48106E536A90A8C49940C0BFE459DA5AFB50395D4",
+      "total_count": 28,
+      "returned_count": 28,
+      "sma_alias_condition_count": 28
+    }
+  },
+  "comparison": {
+    "b_only": ["NCT06322654"],
+    "d_only": [],
+    "union_count": 29
+  }
+}
